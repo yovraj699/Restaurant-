@@ -1,0 +1,86 @@
+body{
+    background-image: url(contact-unsplash.jpg);
+    background-size: cover;
+    background-position: top;
+    background-repeat: no-repeat
+    
+}
+.navbar{
+    height: 120px;
+    width: 100%vh;
+    background-color: #4b2e05; 
+    
+    background-repeat: no-repeat;
+    text-align: center;
+    margin-top: -20px;
+    margin-left: -10px;
+    margin-right: -10px;
+    list-style-type: none;
+    padding: 20px;
+}
+h1{
+        color: #ffffff;
+        padding-bottom: 20px;
+
+    }
+
+    #container{
+    display: flex;
+    justify-content: space-evenly;
+    text-align: center;
+    list-style-type: none; 
+}
+a{
+    color: #f5deb3;
+    padding: 10px;
+}
+#container2{
+    height: 200px;
+    width: 100%;
+    background-color:#B0E0E6;
+    border: 4px solid #B0E0E6;
+    border-radius: 5px;
+    position: absolute;
+    top: 550px;
+    padding-left: 0px;
+    margin-left: 0px;
+    padding-right:0px;
+}
+h3{
+    padding: 0px;
+    margin: 5px;
+    text-align: center;
+     font-family:  'Roboto', sans-serif;
+}
+#instalogo{
+    height: 50px;
+    width: 50px;
+    border: 1px solid black;
+    border-radius: 10px;
+    background-image: url(instalogo-unsplash.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    position: absolute;
+    left: 450px;
+}
+#facebook{
+    height: 50px;
+    width: 50px;
+    border: 1px solid black;
+    border-radius: 10px;
+    background-image: url(facebook-unsplash.jpg);
+    background-size: cover;
+    position: absolute;
+    left: 650px;
+}
+#twitter{
+    height: 50px;
+    width: 50px;
+    border: 1px solid black;
+    border-radius: 10px;
+    background-image: url(twitter-unsplash.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    position: absolute;
+    left: 850px;
+}

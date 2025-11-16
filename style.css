@@ -1,0 +1,60 @@
+body{
+    background-image: url(homeunsplash.jpg);
+    background-size: cover;
+    background-position: top;
+    background-repeat: no-repeat
+    
+}
+.navbar{
+    height: 120px;
+    width: 100%vh;
+    background-color: #4b2e05; 
+    
+    background-repeat: no-repeat;
+    text-align: center;
+    margin-top: -20px;
+    margin-left: -10px;
+    margin-right: -10px;
+    list-style-type: none;
+    padding: 20px;
+}
+
+    h1{
+        color: #ffffff;
+        padding-bottom: 20px;
+
+    }
+
+    #container{
+    display: flex;
+    justify-content: space-evenly;
+    text-align: center;
+    list-style-type: none; 
+}
+a{
+    color: #f5deb3;
+    padding: 10px;
+}
+#container1{
+    height: 200px;
+    width: 200px;
+    background-color: aqua;
+    border: 2px solid black;
+    border-radius: 50%;
+    background-image: url(resturant-logo.jpeg);
+    background-size: cover;
+    position: absolute;
+    top: 170px;
+    left: 520px; 
+}
+p{
+    position: absolute;
+    top: 370px;
+    left: 200px; 
+    font-size: 40px;
+    color: #f5deb3;
+}
+
+
+
+
